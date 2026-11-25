@@ -12,11 +12,11 @@
 
 ## 🙋‍♂️ About Me
 
-- 🔭 I'm currently working on **WealthFlow**
+- 🔭 I'm currently working on **WealthFlux**
 - 🌱 I'm currently learning **backend development & AI code agents use cases**
 - 👯 I'm looking to collaborate on **open source projects**
-- 💬 Ask me about **[Your areas of expertise]**
-- ⚡ Fun fact: **[Something interesting about you]**
+- 💬 Ask me about **Frontend and Backend Development**
+- ⚡ Fun fact: **I am an Intermediate Student**
 
 ---
 
