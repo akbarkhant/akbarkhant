@@ -35,7 +35,7 @@ I take software from initial database design to live, secure server deployment. 
 
 | Project | Summary | Core Stack | Links |
 | :--- | :--- | :--- | :--- |
-| 🌐 **WealthFlux** | Full-stack personal finance & budgeting platform featuring real-time updates, Web Push alerts, and AI financial insights. Deployed on a self-hosted Linux VPS. | `React` · `Node.js` · `PostgreSQL` · `Socket.io` | [Live Demo](https://wealth-flux.vercel.app) · [Source](https://github.com/akbarkhant/WealthFlux.git) |
+| 🌐 **WealthFlux** | Full-stack personal finance & budgeting platform featuring real-time updates, Web Push alerts, and AI financial insights. Deployed on a self-hosted Linux VPS. | `React` · `Node.js` · `PostgreSQL` · `Socket.io` | [Live Demo](https://softarhivesystems.tech) · [Source](https://github.com/akbarkhant/WealthFlux.git) |
 | 🗂️ **Psys_Portal** | Offline enterprise document search & archiving portal engineered to index and serve 50GB+ of PDFs across a local office network. | `ASP.NET Core` · `Angular` · `SQL Server` · `IIS` | *Enterprise Deployment* |
 | 💊 **PharmaSuite** | Comprehensive pharmacy management system covering inventory tracking, billing, and local database administration. | `C# / .NET` · `SQL Server` | *Commercial Product* |
 | ⚡ **BEE** | High-throughput web application pairing an asynchronous Python backend with a modern TypeScript frontend. | `TypeScript` · `Python` · `FastAPI` · `PostgreSQL` | [Live Demo](https://bee-7.vercel.app) · [Source](https://github.com/akbarkhant/BEE.git) |
