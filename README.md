@@ -1,34 +1,51 @@
 <div align="center">
 
-# Hey there, I'm Akbar Khan 👋
+# Akbar Khan
+### Full-Stack Software Engineer · Enterprise Systems Architect · Founder @ SoftArchiveSystems
 
-### Full-Stack Software Engineer · Systems Architect · Founder @ SoftArchiveSystems
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=540&lines=Building+production+web+%26+enterprise+software;Self-hosted+VPS+%26+offline+LAN+architectures;Available+for+freelance+%26+custom+builds)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6C63FF&center=true&vCenter=true&width=520&lines=Building+production+web+%26+enterprise+systems;Self-hosted+infrastructure+%26+LAN+architectures;Open+source+builder+%26+problem+solver)](https://git.io/typing-svg)
+<br/>
 
-<p align="center">
-  <a href="https://akbarkhant.com"><img src="https://img.shields.io/badge/Available_for-Freelance_%26_Consulting-2EA44F?style=for-the-badge" alt="Available for work"/></a>
-  <a href="https://github.com/akbarkhant?tab=followers"><img src="https://img.shields.io/github/followers/akbarkhant?style=for-the-badge&color=6C63FF" alt="GitHub Followers"/></a>
-</p>
+[![Hire Me - Email](https://img.shields.io/badge/Hire_Me_Directly-Email_Akbar-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akbarkhant101@gmail.com?subject=Project%20Inquiry%20-%20Software%20Development)
+[![Message on LinkedIn](https://img.shields.io/badge/DM_on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akbarkhant)
+[![Visit Portfolio](https://img.shields.io/badge/Live_Portfolio-akbarkhant.com-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akbarkhant.com)
 
 </div>
 
 ---
 
-## 🙋‍♂️ About Me
+## 💼 Services & Solutions (Available for Hire)
 
-I bridge the gap between modern web development and resilient, self-hosted backend infrastructure. While balancing my studies as an Intermediate student, I architect and deploy end-to-end software solutions—ranging from AI-assisted personal finance platforms to offline, LAN-isolated enterprise document management systems.
+I take software from initial database design to live, secure server deployment. If you need a reliable engineer to build, fix, or self-host your system, reach out via **[Email](mailto:akbarkhant101@gmail.com?subject=Service%20Inquiry)** or **[LinkedIn](https://linkedin.com/in/akbarkhant)**.
 
-- 🔭 **Currently Building:** [**WealthFlux**](https://wealth-flux.vercel.app) (AI-powered finance platform), **Psys_Portal** (high-volume LAN document archiving), and **PharmaSuite** (end-to-end pharmacy management).
-- 🏗️ **Engineering Focus:** Modular backend architectures, `HttpOnly` cookie security, relational database optimization, and self-hosted VPS/IIS deployments (Nginx, PM2, Docker).
-- 🤝 **Open to:** Freelance full-stack contracts, custom enterprise software development, and open-source collaborations.
-- 💬 **Ask Me About:** Full-stack architecture (React/Angular + Node/ASP.NET/FastAPI), PostgreSQL/SQL Server, or deploying apps without relying on bloated third-party cloud lock-in.
+| Service | What You Get | Ideal For |
+| :--- | :--- | :--- |
+| **Full-Stack Web Apps & SaaS MVPs** | End-to-end web applications with secure authentication (`HttpOnly` cookies), clean modular APIs, and responsive UIs (`React`, `Angular`, `Node.js`, `FastAPI`). | Startups, founders, and businesses launching a new product or dashboard. |
+| **Offline LAN & Enterprise Software** | High-speed local-network portals, document archiving systems, and inventory/POS software (`ASP.NET Core`, `SQL Server`, `IIS`) with zero cloud dependency. | Offices, pharmacies, clinics, and companies requiring 100% local data privacy. |
+| **VPS Deployment & Server Setup** | Production deployment on Linux VPS (`Nginx`, `PM2`, `Docker`, `PostgreSQL`, SSL) to eliminate expensive managed hosting bills. | Teams migrating off Vercel/Heroku or launching production infrastructure. |
+| **Custom Automation & APIs** | RESTful APIs, database migrations, PDF/document processing pipelines, and third-party AI integrations (`Python`, `Node.js`, `C#`). | Businesses looking to automate manual workflows and data handling. |
+
+> **Want to discuss a project or get a quote?**  
+> 📧 Email me at **[akbarkhant101@gmail.com](mailto:akbarkhant101@gmail.com?subject=Project%20Quote%20Request)** or connect on **[LinkedIn](https://linkedin.com/in/akbarkhant)** / **[Twitter (X)](https://twitter.com/akbarkhant)** with your requirements.
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Production & Featured Work
 
-### Languages
+| Project | Summary | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| 🌐 **WealthFlux** | Full-stack personal finance & budgeting platform featuring real-time updates, Web Push alerts, and AI financial insights. Deployed on a self-hosted Linux VPS. | `React` · `Node.js` · `PostgreSQL` · `Socket.io` | [Live Demo](https://wealth-flux.vercel.app) · [Source](https://github.com/akbarkhant/WealthFlux.git) |
+| 🗂️ **Psys_Portal** | Offline enterprise document search & archiving portal engineered to index and serve 50GB+ of PDFs across a local office network. | `ASP.NET Core` · `Angular` · `SQL Server` · `IIS` | *Enterprise Deployment* |
+| 💊 **PharmaSuite** | Comprehensive pharmacy management system covering inventory tracking, billing, and local database administration. | `C# / .NET` · `SQL Server` | *Commercial Product* |
+| ⚡ **BEE** | High-throughput web application pairing an asynchronous Python backend with a modern TypeScript frontend. | `TypeScript` · `Python` · `FastAPI` · `PostgreSQL` | [Live Demo](https://bee-7.vercel.app) · [Source](https://github.com/akbarkhant/BEE.git) |
+| 🔥 **Portfolio** | Personal engineering hub, case studies, and direct client booking portal. | `Angular` · `Node.js` · `PostgreSQL` | [Live Site](https://akbarkhant.com) · [Source](https://github.com/akbarkhant/Portfolio.git) |
+
+---
+
+## 🛠️ Core Tech Stack
+
+**Languages:**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
@@ -36,7 +53,7 @@ I bridge the gap between modern web development and resilient, self-hosted backe
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### Frontend & Backend
+**Frameworks & Backend:**  
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
@@ -44,7 +61,7 @@ I bridge the gap between modern web development and resilient, self-hosted backe
 ![.NET](https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### Databases, DevOps & Infrastructure
+**Databases & Infrastructure:**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -54,28 +71,15 @@ I bridge the gap between modern web development and resilient, self-hosted backe
 
 ---
 
-## 🚀 Featured & Production Projects
+## 👨‍💻 Quick Background
 
-| Project | What It Solves | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| 🌐 **WealthFlux** | Full-stack personal finance & budget intelligence platform featuring real-time updates, Web Push notifications, and AI-driven financial insights. Self-hosted with Nginx & PM2. | `React` · `Node.js` · `PostgreSQL` · `Socket.io` | [Live Demo](https://wealth-flux.vercel.app) · [Repo](https://github.com/akbarkhant/WealthFlux.git) |
-| 🗂️ **Psys_Portal** *(Enterprise)* | High-speed, offline LAN document search and archiving engine engineered to index and serve 50GB+ of critical enterprise PDFs with zero internet dependency. | `ASP.NET Core` · `Angular` · `SQL Server` · `IIS` | *Private Enterprise System* |
-| 💊 **PharmaSuite** *(Enterprise)* | All-in-one pharmacy inventory, billing, and operations management suite built for speed, reliability, and strict local data ownership. | `SQL Server` · `C# / .NET` · `Modern UI` | *In Active Development* |
-| ⚡ **BEE** | High-performance API-driven web application combining asynchronous Python backends with a responsive TypeScript frontend. | `TypeScript` · `Python` · `FastAPI` · `PostgreSQL` | [Live Demo](https://bee-7.vercel.app) · [Repo](https://github.com/akbarkhant/BEE.git) |
-| 🔥 **Portfolio** | Personal engineering hub and project showcase built with a modular full-stack architecture. | `Angular` · `Node.js` · `PostgreSQL` | [Live Site](https://akbarkhant.com) · [Repo](https://github.com/akbarkhant/Portfolio.git) |
+- **Founder @ SoftArchiveSystems:** Building document-archiving and business automation software tailored for reliability and strict data ownership.
+- **Engineering Philosophy:** Clean separation of concerns, security-first API design, and infrastructure self-reliance over fragile third-party dependencies.
+- **Continuous Builder:** Shipping production enterprise tools and open-source web apps alongside my Intermediate studies.
 
 ---
 
-## 💼 What I Can Build For You (Services)
-
-Looking for a reliable engineer to take an idea from database schema to live server deployment? I specialize in:
-- **Custom Web Applications:** Scalable SaaS MVPs, dashboards, and client portals using React, Angular, Node.js, or FastAPI.
-- **Enterprise & Offline LAN Systems:** Internal business tools, document archiving portals, and inventory management systems that keep your company data 100% private and local.
-- **VPS Deployment & DevOps:** Moving your app off expensive managed platforms onto secure, self-hosted Linux VPS environments (Nginx, SSL, PM2, Docker, PostgreSQL).
-
----
-
-## 📊 GitHub Activity
+## 📊 GitHub Metrics
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=akbarkhant&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
@@ -84,18 +88,20 @@ Looking for a reliable engineer to take an idea from database schema to live ser
 
 ---
 
-## 🤝 Let's Connect & Build Together
+## 📬 Direct Contact & Socials
+
+Ready to start a project, collaborate on open source, or hire me for a build? Reach out through any channel below:
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akbarkhant.com)
+[![Email](https://img.shields.io/badge/akbarkhant101@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akbarkhant101@gmail.com?subject=Project%20Inquiry)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akbarkhant)
-[![Email](https://img.shields.io/badge/Hire_Me_Via_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akbarkhant101@gmail.com)
+[![Portfolio](https://img.shields.io/badge/akbarkhant.com-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://akbarkhant.com)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/akbarkhant)
-[![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/akbarkhant)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/akbarkhant)
 
 <br/>
 
-⭐️ **Found a repo useful or interesting? Drop a star—it helps more developers discover my work!**
+⭐️ **Follow my GitHub or star a repository to stay updated on my latest open-source tools and releases!**
 
 </div>
